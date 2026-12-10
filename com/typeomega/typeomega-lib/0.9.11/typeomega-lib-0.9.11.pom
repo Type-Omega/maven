@@ -3,5 +3,5 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.typeomega</groupId>
   <artifactId>typeomega-lib</artifactId>
-  <version>0.9.4</version>
+  <version>0.9.11</version>
 </project>
