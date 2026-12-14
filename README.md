@@ -1,5 +1,7 @@
 # Type-Omega Maven
 
+**English** · [Português](README.pt-BR.md) · [中文](README.zh-CN.md)
+
 Maven repository for the organisation's mods, served by GitHub Pages at **https://type-omega.github.io/maven/**. No login is needed to download.
 
 ```groovy
